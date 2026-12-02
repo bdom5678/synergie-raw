@@ -17,7 +17,7 @@ ITER = 600_000
 REF_KEEP = ['dateRef', 'client', 'secteur', 'produit', 'cboId', 'cbo', 'agence', 'zone', 'statut', 'primeEstimee',
             'primeTotaleEstimee', 'dateCotation', 'primeSignee', 'primeEncaissee', 'primeTotaleEncaissee', 'fraisGestion', 'cotisation', 'periodicite', 'createdAt',
             'dossierCompletLe', 'attente', 'attenteDepuis', 'attenteMotif', 'derniereRelance', 'derniereRelancePar', 'offreLe',
-            'relancesTechnique', 'demandeRef']
+            'relancesTechnique', 'demandeRef', 'risque']
 CBO_DROP = {'updatedBy', 'notes', 'createdBy'}
 
 
