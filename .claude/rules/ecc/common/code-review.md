@@ -33,12 +33,11 @@ Before marking code complete:
 - [ ] Errors are handled explicitly
 - [ ] No hardcoded secrets or credentials
 - [ ] No console.log or debug statements
-- [ ] Tests exist for new functionality
-- [ ] Test coverage meets 80% minimum
+- [ ] Tests exist where testing.md asks for them
 
 ## Security Review Triggers
 
-**STOP and use security-reviewer agent when:**
+**Use the `security-review` skill when the change touches:**
 
 - Authentication or authorization code
 - User input handling
@@ -57,19 +56,6 @@ Before marking code complete:
 | MEDIUM | Maintainability concern, including an unexplained source file over the soft 800-line ceiling | **INFO** - Consider fixing |
 | LOW | Style or minor suggestion | **NOTE** - Optional |
 
-## Agent Usage
-
-Use these agents for code review:
-
-| Agent | Purpose |
-|-------|---------|
-| **code-reviewer** | General code quality, patterns, best practices |
-| **security-reviewer** | Security vulnerabilities, OWASP Top 10 |
-| **typescript-reviewer** | TypeScript/JavaScript specific issues |
-| **python-reviewer** | Python specific issues |
-| **go-reviewer** | Go specific issues |
-| **rust-reviewer** | Rust specific issues |
-
 ## Review Workflow
 
 ```
@@ -77,8 +63,6 @@ Use these agents for code review:
 2. Check security checklist first
 3. Review code quality checklist
 4. Run relevant tests
-5. Verify coverage >= 80%
-6. Use appropriate agent for detailed review
 ```
 
 ## Common Issues to Catch
@@ -103,13 +87,6 @@ Use these agents for code review:
 - Symptom-level bug fix - check the function's other callers; a guard in the
   shared function beats a guard repeated in each caller
 
-### Performance
-
-- N+1 queries - use JOINs or batching
-- Missing pagination - add LIMIT to queries
-- Unbounded queries - add constraints
-- Missing caching - cache expensive operations
-
 ## Approval Criteria
 
 - **Approve**: No CRITICAL or HIGH issues
@@ -123,4 +100,3 @@ This rule works with:
 - [testing.md](testing.md) - Test coverage requirements
 - [security.md](security.md) - Security checklist
 - [git-workflow.md](git-workflow.md) - Commit standards
-- [agents.md](agents.md) - Agent delegation

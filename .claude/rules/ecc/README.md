@@ -2,12 +2,11 @@
 
 Copiées depuis https://github.com/affaan-m/ECC (commit 4adeee6, licence MIT, voir LICENSE).
 
-- `common/` : règles générales (sans `agents.md`, car les agents ECC ne sont pas installés ici).
-- `web/` : s'applique aux fichiers HTML/CSS.
-- `python/` : s'applique aux scripts `outils/*.py` (sans `fastapi.md`).
+- `common/` : règles générales, adaptées à ce dépôt (sans `agents.md` ; `testing.md` et `development-workflow.md` réécrits ; pas de seuil de couverture ni de TDD obligatoire).
+- `web/` : s'applique aux fichiers HTML/CSS (sans `design-quality.md` ni `hooks.md`).
+- `python/` : s'applique aux scripts `outils/*.py` (sans `fastapi.md` ni `hooks.md`).
 
 Compétences ajoutées dans `.claude/skills/` : security-review, security-scan,
-frontend-patterns, frontend-a11y, accessibility.
+frontend-a11y, accessibility (frontend-patterns retiré : exemples React uniquement).
 
-Aucun hook ECC n'est installé. Certaines règles citent des agents ECC
-(planner, code-reviewer…) qui ne sont pas présents : ces renvois sont sans effet.
+Aucun hook ni agent ECC n'est installé.

@@ -1,8 +1,8 @@
 # Coding Style
 
-## Immutability (CRITICAL)
+## Immutability (preferred)
 
-ALWAYS create new objects, NEVER mutate existing ones:
+Prefer returning new objects over mutating shared ones, where it stays simple:
 
 ```
 // Pseudocode
@@ -99,4 +99,4 @@ Before marking work complete:
 - [ ] No deep nesting (>4 levels)
 - [ ] Proper error handling
 - [ ] No hardcoded values (use constants or config)
-- [ ] No mutation (immutable patterns used)
+- [ ] No surprising mutation of shared data
